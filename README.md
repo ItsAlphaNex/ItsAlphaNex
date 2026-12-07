@@ -1,18 +1,16 @@
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/profile-banner.png" width="100%"/>
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=220&section=header&text=ItsAlphaNex&fontSize=70&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=Anonymous%20%7C%20Developer%20%7C%20Creator&descAlignY=58&descSize=20" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+build+websites+%26+apps;AI+tools+%7C+Web+Dev+%7C+Creator;Code.+Create.+Repeat." alt="Typing SVG" />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+build+websites+%26+apps;AI+tools+%7C+Web+Dev+%7C+Creator;Think+Beyond.+Code+Beyond." alt="Typing SVG" />
 </div>
 
 ## 🎯 About Me
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="70%"/>
-</p>
+<table>
+<tr>
+<td width="55%">
 
-<h3 align="center">Think Beyond. Code Beyond. 🐐</h3>
+<h3>Think Beyond. Code Beyond. 🐐</h3>
 
 🚀 Passionate Developer | AI Enthusiast
 
@@ -26,6 +24,15 @@
 
 🌐 Dream • Build • Innovate
 
+</td>
+<td width="45%">
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="100%"/>
+</td>
+</tr>
+</table>
+
+> *"Dream • Build • Innovate"* — **ItsAlphaNex**
+
 ## 🌐 Connect With Me
 
 <p align="left">
@@ -36,7 +43,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,android" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,android,git,github,vscode,firebase,figma,canva" />
 </p>
 
 <p align="center">
@@ -45,7 +52,11 @@
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 </p>
 
 ## 📊 GitHub Analytics
@@ -55,8 +66,13 @@
 </p>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=tokyonight" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItsAlphaNex&theme=tokyonight&utcOffset=5.5" width="49%"/>
+</p>
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
 </p>
 
 <p align="center">
@@ -66,7 +82,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=radical&no-frame=true&row=1&column=6" />
+<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=radical&no-frame=true&row=2&column=4" />
 </p>
 
 <div align="center">
