@@ -51,12 +51,12 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsAlphaNex&theme=tokyo-night&hide_border=true" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsAlphaNex&theme=tokyonight" width="100%"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ItsAlphaNex&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsAlphaNex&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=tokyonight" height="165"/>
 </p>
 
 <p align="center">
