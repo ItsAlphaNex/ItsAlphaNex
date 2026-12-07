@@ -59,25 +59,17 @@
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 </p>
 
-## 📊 GitHub Analytics
+## ◈ GITHUB ANALYTICS
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsAlphaNex&theme=dracula" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsAlphaNex&theme=dracula" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItsAlphaNex&theme=dracula&utcOffset=5.5" width="49%"/>
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=gruvbox"/>
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=dracula" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=dracula" width="49%"/>
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=gruvbox"/>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=ItsAlphaNex&theme=dracula&hide_border=true" />
-</p>
+<img src="https://streak-stats.demolab.com?user=ItsAlphaNex&hide_border=true&background=0B0D10&ring=D4AF72&fire=D4AF72&currStreakLabel=D4AF72&sideLabels=C0C5CE&dates=C0C5CE"/>
+
+</div>
 
 ## 🐍 Contribution Snake
 
