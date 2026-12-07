@@ -26,7 +26,7 @@
 
 </td>
 <td width="45%">
-<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/about-image.jpg" width="100%"/>
 </td>
 </tr>
 </table>
