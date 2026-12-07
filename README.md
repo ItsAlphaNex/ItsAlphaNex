@@ -12,12 +12,7 @@
 <img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="70%"/>
 </p>
 
-- 🔭 Building AI websites and Android apps
-- 🌱 Learning web development every day
-- 🎬 Creator — videos, posters and designs
-- ⚡ I build everything from my phone
-
-> *"Code. Create. Repeat."* — **ItsAlphaNex**
+<h3 align="center">Think Beyond. Code Beyond. 🐐</h3>
 
 ## 🌐 Connect With Me
 
