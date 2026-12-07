@@ -62,27 +62,27 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsAlphaNex&theme=tokyonight" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsAlphaNex&theme=dracula" width="100%"/>
 </p>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItsAlphaNex&theme=tokyonight&utcOffset=5.5" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsAlphaNex&theme=dracula" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItsAlphaNex&theme=dracula&utcOffset=5.5" width="49%"/>
 </p>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=tokyonight" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=dracula" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=dracula" width="49%"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=ItsAlphaNex&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=ItsAlphaNex&theme=dracula&hide_border=true" />
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=matrix&no-frame=true&row=2&column=3" />
+<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=tokyonight&no-frame=true&row=2&column=3" />
 </p>
 
 <div align="center">
