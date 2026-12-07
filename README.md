@@ -14,6 +14,18 @@
 
 <h3 align="center">Think Beyond. Code Beyond. 🐐</h3>
 
+🚀 Passionate Developer | AI Enthusiast
+
+💻 Exploring the world of Coding, AI & Technology.
+
+🤖 Building creative projects and experimenting with new ideas.
+
+⚡ Learning every day. Creating without limits.
+
+🎯 Turning ideas into reality through code.
+
+🌐 Dream • Build • Innovate
+
 ## 🌐 Connect With Me
 
 <p align="left">
