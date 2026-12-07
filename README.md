@@ -14,18 +14,30 @@
 
 ## ◈ SYSTEM PROFILE
 
-```text
-╔══════════════════════════════════════════════╗
-║              ITSALPHANEX                     ║
-╠══════════════════════════════════════════════╣
-║  STATUS       : ONLINE                       ║
-║  ROLE         : DEVELOPER / TECH EXPLORER    ║
-║  FOCUS        : CODING & AUTOMATION          ║
-║  INTERESTS    : AI / WEB / TECHNOLOGY        ║
-║  MINDSET      : CONTINUOUS LEARNING          ║
-║  OBJECTIVE    : BUILD SOMETHING EXTRAORDINARY║
-╚══════════════════════════════════════════════╝
-```
+<table>
+<tr>
+<td width="38%">
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/about-image.jpg" width="100%"/>
+</td>
+<td width="62%">
+
+<h3>ITSALPHANEX</h3>
+
+🟢 <b>STATUS</b> — ONLINE
+
+💻 <b>ROLE</b> — Developer / Tech Explorer
+
+⚙️ <b>FOCUS</b> — Coding & Automation
+
+🤖 <b>INTERESTS</b> — AI / Web / Technology
+
+🧠 <b>MINDSET</b> — Continuous Learning
+
+🎯 <b>OBJECTIVE</b> — Build Something Extraordinary
+
+</td>
+</tr>
+</table>
 
 ## ◈ TECH STACK
 
