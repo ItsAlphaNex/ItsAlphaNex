@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/profile-banner.png" width="100%"/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+build+websites+%26+apps;AI+tools+%7C+Web+Dev+%7C+Creator;Think+Beyond.+Code+Beyond." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=D4AF72&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+build+websites+%26+apps;AI+tools+%7C+Web+Dev+%7C+Creator;Think+Beyond.+Code+Beyond." alt="Typing SVG" />
 </div>
 
 ## 🎯 About Me
@@ -90,5 +90,5 @@
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D10,50:D4AF72,100:0B0D10&height=120&section=footer" width="100%"/>
 </div>
