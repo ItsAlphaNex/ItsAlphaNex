@@ -39,14 +39,6 @@
 </tr>
 </table>
 
-## ⚔️ STICK FIGHT
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/stick-fight.gif" width="100%"/>
-</div>
-
----
-
 ## ◈ TECH STACK
 
 <div align="center">
