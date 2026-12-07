@@ -89,11 +89,13 @@
 </picture>
 </p>
 
-## 🏆 GitHub Trophies
+## 🏆 ELITE ACHIEVEMENTS
 
-<p align="center">
-<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=tokyonight&no-frame=true&row=2&column=3" />
-</p>
+<div align="center">
+
+<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=darkhub&no-frame=true&margin-w=8&column=4" width="100%"/>
+
+</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer" width="100%"/>
