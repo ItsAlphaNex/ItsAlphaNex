@@ -82,7 +82,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=radical&no-frame=true&row=2&column=4" />
+<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=matrix&no-frame=true&row=2&column=3" />
 </p>
 
 <div align="center">
