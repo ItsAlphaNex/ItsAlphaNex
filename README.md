@@ -8,37 +8,14 @@
 
 ## 🎯 About Me
 
-<table>
-<tr>
-<td width="55%">
+<p align="center">
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="70%"/>
+</p>
 
-```javascript
-const alphaNex = {
-  role: "Developer & Creator",
-  location: "India 🇮🇳",
-  building: [
-    "AI Websites",
-    "Android Apps",
-    "Animated Videos"
-  ],
-  learning: [
-    "Web Development",
-    "AI Tools",
-    "App Development"
-  ],
-  tech: {
-    frontend: ["HTML", "CSS", "JavaScript"],
-    tools: ["GitHub", "VS Code", "Android"]
-  }
-};
-```
-
-</td>
-<td width="45%">
-<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/anonymous-banner.png" width="100%"/>
-</td>
-</tr>
-</table>
+- 🔭 Building AI websites and Android apps
+- 🌱 Learning web development every day
+- 🎬 Creator — videos, posters and designs
+- ⚡ I build everything from my phone
 
 > *"Code. Create. Repeat."* — **ItsAlphaNex**
 
