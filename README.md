@@ -71,11 +71,11 @@
 
 ---
 
-# ◈ 03 — CONTRIBUTION HEATMAP
+# ◈ 03 — 3D CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/C0C5CE/ItsAlphaNex" width="100%" />
+<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
 
 </div>
 
