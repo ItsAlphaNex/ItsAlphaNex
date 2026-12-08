@@ -49,83 +49,7 @@
 
 ---
 
-# ◈ 01 — GITHUB OVERVIEW
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsAlphaNex&theme=github_dark" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ItsAlphaNex&theme=github_dark" width="49%" />
-
-</div>
-
----
-
-# ◈ 02 — CONTRIBUTION STREAK
-
-<div align="center">
-
-<img width="85%" src="https://streak-stats.demolab.com?user=ItsAlphaNex&hide_border=true&background=0B0D10&ring=C0C5CE&fire=F5F5F2&currStreakLabel=C0C5CE&sideLabels=C0C5CE&dates=8A929E&currStreakNum=F5F5F2&sideNums=F5F5F2" />
-
-</div>
-
----
-
-# ◈ 03 — 3D CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
-
-</div>
-
----
-
-# ◈ CONTRIBUTION SNAKE
-
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/output/github-contribution-grid-snake.svg">
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ItsAlphaNex/ItsAlphaNex/output/github-contribution-grid-snake.svg">
-</picture>
-</div>
-
----
-
-# ◈ 04 — ACTIVITY GRAPH
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItsAlphaNex&theme=github_dark" width="100%" />
-
-</div>
-
----
-
-# ◈ 05 — DEVELOPER ACTIVITY ANALYTICS
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsAlphaNex&theme=github_dark" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItsAlphaNex&theme=github_dark&utcOffset=5.5" width="49%" />
-
-</div>
-
----
-
-# ◈ 06 — GITHUB TROPHIES
-
-<div align="center">
-
-<img src="https://trophy.ryglcloud.net/?username=ItsAlphaNex&theme=onestar&no-frame=true&column=4&margin-w=12" width="100%" />
-
-</div>
-
----
-
-# ◈ 07 — FEATURED REPOSITORY
+# ◈ 01 — FEATURED REPOSITORY
 
 <div align="center">
 
@@ -137,7 +61,7 @@
 
 ---
 
-# ◈ 08 — CONNECT WITH ME
+# ◈ 02 — CONNECT WITH ME
 
 <div align="center">
 
